@@ -72,6 +72,20 @@ S. Dhungel, M. K. Ward, G. A. Barreto, et al., including **Md Ariful Hoque**
 :::
 
 
+## Conference abstracts
+
+::: {.publication-card}
+
+### Breaking Barriers to Fertility Preservation (FP): A Comprehensive Study of Diverse Cancer Patients
+
+Staci J. Marbin, Keya Ganatra, Bibiana Escobar, Sunwoo Han, **Md Ariful Hoque**, and Pasquale Patrizio  
+*Fertility and Sterility*, 2026. Abstract O-143, ASRM Scientific Congress.
+
+[View Abstract](https://doi.org/10.1016/j.fertnstert.2026.08.251){.btn .btn-sm .btn-outline-primary}
+
+:::
+
+
 ## In revision
 
 ::: {.publication-card}

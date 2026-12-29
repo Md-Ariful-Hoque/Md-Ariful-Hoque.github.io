@@ -2,16 +2,13 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.37">
+<meta name="generator" content="quarto-1.7.32">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
 <title>Research – Md Ariful Hoque</title>
 <style>
-/* Default styles provided by pandoc.
-** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
-*/
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
 div.columns{display: flex; gap: min(4vw, 1.5em);}
@@ -37,12 +34,11 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-158031087360bce0ff56dc785ce39e06.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-7f537555e85d979099ed792706140d7e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -75,7 +71,7 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed fullcontent quarto-light">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -152,19 +148,7 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#methodological-research" id="toc-methodological-research" class="nav-link active" data-scroll-target="#methodological-research">Methodological Research</a></li>
-  <li><a href="#biomedical-public-health-research" id="toc-biomedical-public-health-research" class="nav-link" data-scroll-target="#biomedical-public-health-research">Biomedical &amp; Public Health Research</a></li>
-  <li><a href="#survival-analysis-machine-learning" id="toc-survival-analysis-machine-learning" class="nav-link" data-scroll-target="#survival-analysis-machine-learning">Survival Analysis &amp; Machine Learning</a></li>
-  <li><a href="#environmental-epidemiologic-methods" id="toc-environmental-epidemiologic-methods" class="nav-link" data-scroll-target="#environmental-epidemiologic-methods">Environmental &amp; Epidemiologic Methods</a></li>
-  <li><a href="#research-goal" id="toc-research-goal" class="nav-link" data-scroll-target="#research-goal">Research Goal</a></li>
-  </ul>
-</nav>
-    </div>
+    
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
@@ -187,74 +171,24 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>My research spans methodological statistics, biostatistics, epidemiology, and health data science. I am particularly interested in developing and evaluating statistical methods and applying them to complex biomedical and public health data.</p>
-<section id="methodological-research" class="level2 research-section">
-<h2 class="anchored" data-anchor-id="methodological-research">Methodological Research</h2>
-<p>My methodological research focuses on <strong>regression modeling, statistical inference, multicollinearity, shrinkage estimation, and Monte Carlo simulation</strong>.</p>
-<p>Current and previous work includes:</p>
-<ul>
-<li>Development and evaluation of one- and two-parameter regression estimators under multicollinearity</li>
-<li>Empirical comparison of Type I error and statistical power</li>
-<li>Ridge regression and Liu-type estimators</li>
-<li>Elastic Net and robust estimation methods</li>
-<li>Monte Carlo simulation studies</li>
-<li>Applications of statistical methodology to real-world datasets</li>
-</ul>
+<section id="regression-with-correlated-predictors" class="level2">
+<h2 data-anchor-id="regression-with-correlated-predictors">Regression with correlated predictors</h2>
+<p>When predictors are highly correlated, ordinary least squares estimates become unstable. I develop and compare one- and two-parameter estimators (ridge and Liu-type) that trade a little bias for much less variance. I use Monte Carlo simulation to check how they behave, including the Type I error and power of the related tests, and then try them on real data. I have also worked with Elastic Net and robust estimation.</p>
 </section>
-<section id="biomedical-public-health-research" class="level2 research-section">
-<h2 class="anchored" data-anchor-id="biomedical-public-health-research">Biomedical &amp; Public Health Research</h2>
-<p>I collaborate on interdisciplinary research involving:</p>
-<ul>
-<li>Maternal and neonatal health</li>
-<li>Oncology and fertility preservation</li>
-<li>HIV/AIDS and COVID-19</li>
-<li>Alzheimer’s disease</li>
-<li>Environmental and climate health</li>
-<li>Population health</li>
-</ul>
+<section id="alzheimers-disease" class="level2">
+<h2 data-anchor-id="alzheimers-disease">Alzheimer’s disease</h2>
+<p>Using longitudinal data, I model who progresses from cognitively normal to mild cognitive impairment or dementia. The tools are Cox and multi-state survival models, LASSO and DeepSurv, along with biomarker evaluation.</p>
 </section>
-<section id="survival-analysis-machine-learning" class="level2 research-section">
-<h2 class="anchored" data-anchor-id="survival-analysis-machine-learning">Survival Analysis &amp; Machine Learning</h2>
-<p>My work with longitudinal Alzheimer’s disease data includes prediction of progression from cognitively normal (CN) to mild cognitive impairment (MCI) and dementia.</p>
-<p>Methods include:</p>
-<ul>
-<li>Cox proportional hazards models</li>
-<li>Multi-state survival analysis</li>
-<li>LASSO regression</li>
-<li>DeepSurv neural networks</li>
-<li>Longitudinal risk prediction</li>
-<li>Biomarker evaluation</li>
-</ul>
-</section>
-<section id="environmental-epidemiologic-methods" class="level2 research-section">
-<h2 class="anchored" data-anchor-id="environmental-epidemiologic-methods">Environmental &amp; Epidemiologic Methods</h2>
-<p>My collaborative research has involved statistical analysis of environmental exposures and health outcomes using methods including:</p>
-<ul>
-<li>Logistic regression</li>
-<li>Weighted Quantile Sum (WQS) regression</li>
-<li>Bayesian Kernel Machine Regression (BKMR)</li>
-<li>Structural Equation Modeling (SEM)</li>
-<li>Multiple imputation</li>
-<li>Sensitivity analysis</li>
-</ul>
-</section>
-<section id="research-goal" class="level3 research-goal">
-<h3 class="anchored" data-anchor-id="research-goal">Research Goal</h3>
-<p>My broader research goal is to develop statistically rigorous and computationally useful methods that can improve analysis and decision-making in biomedical, clinical, and public health research.</p>
-</section>
+<section id="collaborative-health-research" class="level2">
+<h2 data-anchor-id="collaborative-health-research">Collaborative health research</h2>
+<p>I work with teams on maternal and neonatal health, oncology and fertility preservation, HIV/AIDS, COVID-19, and environmental and climate health. In the environmental studies we have used logistic regression, weighted quantile sum (WQS) regression, Bayesian kernel machine regression (BKMR), structural equation models, multiple imputation and sensitivity analyses.</p>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
-    const icon = "";
-    const anchorJS = new window.AnchorJS();
-    anchorJS.options = {
-      placement: 'right',
-      icon: icon
-    };
-    anchorJS.add('.anchored');
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
         if (clz.startsWith('code-annotation-')) {                     
@@ -297,14 +231,13 @@ ul.task-list li input[type="checkbox"] {
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-      const outerScaffold = trigger.parentElement.cloneNode(true);
-      const codeEl = outerScaffold.querySelector('code');
-      for (const childEl of codeEl.children) {
-        if (isCodeAnnotation(childEl)) {
-          childEl.remove();
+        const codeEl = trigger.previousElementSibling.cloneNode(true);
+        for (const childEl of codeEl.children) {
+          if (isCodeAnnotation(childEl)) {
+            childEl.remove();
+          }
         }
-      }
-      return codeEl.innerText;
+        return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy

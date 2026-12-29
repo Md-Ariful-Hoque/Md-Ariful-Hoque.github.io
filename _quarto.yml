@@ -41,5 +41,6 @@ website:
 format:
   html:
     theme: cosmo
+    anchor-sections: false
     css: styles.css
     toc: true

@@ -17,11 +17,11 @@ Florida International University · Miami, Florida
 </p>
 
 <p class="hero-description">
-I am a PhD Candidate in Biostatistics and Data Analytics at Florida International University. My research focuses on developing and evaluating statistical methods for complex biomedical and public health data.
+I'm a PhD candidate in biostatistics at Florida International University. Much of my methods work is about one problem: what to do when the predictors in a regression model are strongly correlated with each other. I study ridge-type estimators for that setting, mostly through simulation.
 </p>
 
 <p class="hero-description">
-My research interests include statistical inference, regression modeling, multicollinearity, shrinkage estimation, survival analysis, epidemiology, causal inference, and machine learning for health data.
+I also work as a research assistant on health studies, including maternal health, HIV, COVID-19 and Alzheimer's disease.
 </p>
 
 [Download CV](Md_Ariful_Hoque_CV.pdf){.btn .btn-primary}
@@ -46,37 +46,7 @@ My research interests include statistical inference, regression modeling, multic
 
 ::::
 
-## Research Areas
-
-:::: {.research-grid}
-
-::: {.research-card}
-### Statistical Methodology
-
-Regression modeling, statistical inference, multicollinearity, shrinkage estimation, and Monte Carlo simulation.
-:::
-
-::: {.research-card}
-### Biostatistics & Epidemiology
-
-Statistical methods for biomedical, clinical, epidemiologic, and public health research.
-:::
-
-::: {.research-card}
-### Survival & Longitudinal Analysis
-
-Survival modeling, longitudinal health data, disease progression, and risk prediction.
-:::
-
-::: {.research-card}
-### Machine Learning for Health
-
-Machine learning, predictive modeling, and computational methods for complex health data.
-:::
-
-::::
-
-## Featured Publications
+## Recent papers
 
 ::: {.featured-paper}
 
@@ -111,15 +81,5 @@ S. Dhungel, M. K. Ward, G. A. Barreto, et al., including **Md Ariful Hoque**
 
 :::
 
-[View All Publications →](publications.qmd){.btn .btn-primary}
+[All publications](publications.qmd){.btn .btn-primary}
 
-## Current Position
-
-**PhD Candidate (ABD)**  
-Biostatistics & Data Analytics  
-Florida International University  
-Miami, Florida
-
-## Connect
-
-[GitHub](https://github.com/Md-Ariful-Hoque)

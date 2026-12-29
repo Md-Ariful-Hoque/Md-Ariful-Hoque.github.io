@@ -12,10 +12,9 @@ toc: true
 **Florida International University**  
 *August 2023 – Present*
 
-- Conduct methodological research in regression modeling, statistical inference, multicollinearity, and shrinkage estimation.
-- Develop and evaluate one- and two-parameter regression estimators using Monte Carlo simulation.
-- Apply statistical methods to environmental and public health data using R and SAS.
-- Contribute to manuscripts, statistical reports, and reproducible research workflows.
+- Develop one- and two-parameter regression estimators and test them by Monte Carlo simulation.
+- Analyze environmental and public health data in R and SAS.
+- Help write manuscripts and statistical reports.
 
 :::
 
@@ -25,10 +24,10 @@ toc: true
 **Florida International University**  
 *August 2023 – Present*
 
-- Work as a Research Assistant under an NIH RCMI grant.
-- Conduct statistical analyses for interdisciplinary research in maternal health, oncology, HIV/AIDS, COVID-19, climate health, and Alzheimer's disease.
-- Apply regression, survival analysis, epidemiologic methods, machine learning, and advanced statistical modeling to clinical and population-health data.
-- Develop reproducible analytical workflows, publication-ready tables, figures, and statistical reports.
+- Funded under an NIH RCMI grant.
+- Run analyses for studies on maternal health, oncology, HIV/AIDS, COVID-19, climate health, and Alzheimer's disease.
+- Use regression, survival analysis, epidemiologic methods and machine learning on clinical and population data.
+- Prepare tables, figures and reports, with code that can be rerun.
 
 :::
 

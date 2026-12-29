@@ -3,11 +3,9 @@ title: "Publications"
 toc: false
 ---
 
-## Journal Articles & Book Chapters
+## Journal articles and book chapters
 
 ::: {.publication-card}
-
-<span class="publication-year">2026</span>
 
 ### New Two-Parameter Ridge Estimators for Addressing Multicollinearity in Linear Regression: Theory, Simulation, and Applications
 
@@ -22,8 +20,6 @@ toc: false
 
 ::: {.publication-card}
 
-<span class="publication-year">2026</span>
-
 ### Performance of Some Test Statistics for Testing the Regression Coefficients for the One-and Two-Parameter Multicollinear Gaussian Multiple Linear Regression Models: An Empirical Comparison
 
 **Md Ariful Hoque**, Zoran Bursac, and B. M. Golam Kibria  
@@ -33,8 +29,6 @@ In *Advances in Shrinkage and Penalized Estimation Strategies: Honoring the Cont
 
 
 ::: {.publication-card}
-
-<span class="publication-year">2025</span>
 
 ### Excess Mortality Among People with HIV in Florida During the Initial Onset of the COVID-19 Pandemic: A Surveillance-Based Analysis
 
@@ -48,8 +42,6 @@ S. Dhungel, M. K. Ward, G. A. Barreto, et al., including **Md Ariful Hoque**
 
 ::: {.publication-card}
 
-<span class="publication-year">2025</span>
-
 ### Inferences About Two-Parameter Multicollinear Gaussian Linear Regression Models: An Empirical Type I Error and Power Comparison
 
 **Md Ariful Hoque**, Zoran Bursac, and B. M. Golam Kibria  
@@ -62,8 +54,6 @@ S. Dhungel, M. K. Ward, G. A. Barreto, et al., including **Md Ariful Hoque**
 
 ::: {.publication-card}
 
-<span class="publication-year">2024</span>
-
 ### Performance of Some Estimators for the Multicollinear Logistic Regression Model: Theory, Simulation, and Applications
 
 **Md Ariful Hoque** and B. M. Golam Kibria  
@@ -74,8 +64,6 @@ S. Dhungel, M. K. Ward, G. A. Barreto, et al., including **Md Ariful Hoque**
 
 ::: {.publication-card}
 
-<span class="publication-year">2023</span>
-
 ### Some One and Two Parameter Estimators for the Multicollinear Gaussian Linear Regression Model: Simulations and Applications
 
 **Md Ariful Hoque** and B. M. Golam Kibria  
@@ -84,16 +72,12 @@ S. Dhungel, M. K. Ward, G. A. Barreto, et al., including **Md Ariful Hoque**
 :::
 
 
-## Submitted / In Revision
+## In revision
 
 ::: {.publication-card}
-
-<span class="publication-year">In Revision</span>
 
 ### Addressing Multicollinearity Using Two-Parameter Estimators for the Linear Regression Model: Theory, Simulation and Application
 
 **Md Ariful Hoque**, Zoran Bursac, and B. M. Golam Kibria
-
-*Submitted / In Revision*
 
 :::

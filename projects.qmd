@@ -1,90 +1,27 @@
 ---
-title: "Selected Projects"
-toc: true
+title: "Projects"
+toc: false
 ---
 
-This page highlights selected statistical, machine learning, and public health research projects.
+## Alzheimer's disease progression
 
-:::: {.projects-grid}
+Survival and machine learning models on Alzheimer's Disease Neuroimaging Initiative (ADNI) data, following people from cognitively normal to mild cognitive impairment and dementia. Cox regression, multi-state models, LASSO, DeepSurv.
 
-::: {.project-card}
+## Environmental metals and maternal health
 
-### Machine Learning for Breast Cancer Diagnosis
+How mixtures of environmental metals relate to maternal and newborn health outcomes. Logistic regression, WQS, BKMR, structural equation modeling.
 
-Applied machine learning methods to breast cancer diagnosis data for classification and predictive modeling.
+## HIV and COVID-19
 
-**Methods:** Machine Learning · Classification · Predictive Modeling
+I contributed to a study of excess mortality among people with HIV in Florida early in the COVID-19 pandemic, using the Farrington algorithm and regression models.
 
-:::
+## Climate change and community health in Colombia (5C)
 
-::: {.project-card}
+I contributed to this population-based cohort study of climate and health in South America.
 
-## Alzheimer's Disease Progression Modeling
+## Smaller projects
 
-Developed survival and machine-learning models using longitudinal Alzheimer's Disease Neuroimaging Initiative (ADNI) data to study progression from cognitively normal (CN) to mild cognitive impairment (MCI) and dementia.
-
-**Methods:** Cox Regression · Multi-State Survival Analysis · LASSO · DeepSurv · Machine Learning
-
-:::
-
-::: {.project-card}
-
-## Environmental Exposures and Maternal Health
-
-Analyzed associations between environmental metal mixtures and maternal/neonatal health outcomes.
-
-**Methods:** Logistic Regression · WQS Regression · BKMR · Structural Equation Modeling
-
-:::
-
-::: {.project-card}
-
-## HIV and COVID-19 Research
-
-Contributed to epidemiological studies involving HIV/AIDS and COVID-19, including research on excess mortality among people with HIV in Florida during the early COVID-19 period.
-
-**Methods:** Epidemiologic Analysis · Farrington Algorithm · Regression Modeling
-
-:::
-
-::: {.project-card}
-
-## Climate Change and Community Health
-
-Contributed to the **Climate Change and Community Health Consequences in Colombia (5C)** project involving population-based cohort research on climate and health outcomes in South America.
-
-**Area:** Climate Health · Epidemiology · Population Health
-
-:::
-
-::: {.project-card}
-
-## Regression Analysis Using IML
-
-Statistical computing project involving regression analysis using SAS Interactive Matrix Language (IML).
-
-**Methods:** Regression · Matrix Computing · SAS/IML
-
-:::
-
-::: {.project-card}
-
-## Hurricane Harvey: Utility Disruption, Damage, and Household Wellbeing
-
-Analyzed data related to Hurricane Harvey to investigate utility disruption, damage, and household wellbeing.
-
-**Area:** Environmental Health · Disaster Research · Statistical Analysis
-
-:::
-
-::: {.project-card}
-
-## Prediction of Algerian Forest Fires
-
-Developed predictive analyses using data from the Bejaia and Sidi-Bel Abbes regions.
-
-**Area:** Predictive Modeling · Statistical Learning
-
-:::
-
-::::
+- Classifying breast cancer diagnoses with machine learning
+- Regression analysis in SAS/IML
+- Utility disruption, damage and household wellbeing after Hurricane Harvey
+- Predicting forest fires in the Bejaia and Sidi-Bel Abbes regions of Algeria

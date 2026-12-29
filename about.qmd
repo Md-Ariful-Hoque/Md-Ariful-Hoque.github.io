@@ -5,59 +5,17 @@ toc: true
 
 ## Md Ariful Hoque
 
-I am a PhD Candidate (ABD) in **Biostatistics and Data Analytics** at **Florida International University (FIU)** in Miami, Florida.
+I'm a PhD candidate (ABD) in biostatistics and data analytics at Florida International University in Miami, and I expect to finish in summer 2027. Before this I studied statistics at the University of Dhaka and at FIU.
 
-My research interests span methodological and applied biostatistics, with particular interests in regression modeling, statistical inference, multicollinearity, shrinkage estimation, survival analysis, epidemiology, causal inference, clinical research, and machine learning for health data.
+## Tools and methods
 
-My work combines statistical methodology, Monte Carlo simulation, computational statistics, and applications to biomedical and public health research.
+I mostly work in R and SAS, and also use SQL and Python. I write with Quarto, R Markdown and LaTeX, and use Git and GitHub. I have used Excel, SPSS, Stata and REDCap.
 
-## Education
+Methods I use include linear and logistic regression, survival and longitudinal analysis, causal inference, multiple imputation, Monte Carlo simulation, shrinkage estimation, and machine learning, including neural networks.
 
-**PhD Candidate (ABD), Biostatistics & Data Analytics**  
-Florida International University  
-2023 – Expected Summer 2027
+## Membership
 
-**MS in Statistics**  
-Florida International University  
-2023
-
-**MS in Statistics**  
-University of Dhaka  
-2020
-
-**Bachelor of Science (Honors) in Statistics**  
-University of Dhaka  
-2018
-
-## Technical Skills
-
-:::: {.skills-grid}
-
-::: {.skill-box}
-
-**Programming:** R, SAS, SQL, Python
-
-**Statistical Methods:** Regression Modeling, Logistic Regression, Survival Analysis, Longitudinal Data Analysis, Causal Inference, Multiple Imputation, Monte Carlo Simulation, Shrinkage Estimation, Machine Learning, Neural Networks, Deep Learning
-
-:::
-
-::: {.skill-box}
-
-**Research & Reproducibility:** Quarto, R Markdown, Markdown, LaTeX, Git, GitHub
-
-:::
-
-::: {.skill-box}
-
-**Other Software:** Excel, SPSS, STATA, REDCap
-
-:::
-
-::::
-
-## Professional Membership
-
-- American Statistical Association (ASA)
+American Statistical Association
 
 ## Contact
 

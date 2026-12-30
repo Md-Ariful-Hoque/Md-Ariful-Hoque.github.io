@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "Md Ariful Hoque",
     "section": "",
-    "text": "PhD Candidate in Biostatistics & Data Analytics\n\n\nFlorida International University · Miami, Florida\n\n\nI’m a PhD candidate in biostatistics at Florida International University. Much of my methods work is about one problem: what to do when the predictors in a regression model are strongly correlated with each other. I study ridge-type estimators for that setting, mostly through simulation.\n\n\nI also work as a research assistant on health studies, including maternal health, HIV, COVID-19 and Alzheimer’s disease.\n\nDownload CV Email Me\n\nGoogle Scholar · LinkedIn · GitHub · ORCID"
+    "text": "PhD Candidate in Biostatistics & Data Analytics\n\n\nFlorida International University · Miami, Florida\n\n\nI’m a PhD candidate in biostatistics at Florida International University. Much of my methods work is about one problem: what to do when the predictors in a regression model are strongly correlated with each other. I study ridge-type estimators for that setting, mostly through simulation.\n\n\nI also work as a research assistant on health studies, including maternal health, oncology, HIV, COVID-19 and Alzheimer’s disease. Lately I have also been looking at how explainable AI and large language models can be used carefully in statistical work.\n\nDownload CV Email Me\n\nGoogle Scholar · LinkedIn · GitHub · ORCID"
   },
   {
     "objectID": "index.html#recent-papers",
@@ -28,18 +28,11 @@
     "text": "Md Ariful Hoque, B. M. Golam Kibria, and Zoran Bursac\nStats, 9(1), 15, 2026.\nView Publication\n\n\n\nMd Ariful Hoque, Zoran Bursac, and B. M. Golam Kibria\nIn Advances in Shrinkage and Penalized Estimation Strategies: Honoring the Contributions of Professor A. K. Md. Ehsanes Saleh, pp. 327–357. Springer Nature Switzerland, 2026.\n\n\n\nS. Dhungel, M. K. Ward, G. A. Barreto, et al., including Md Ariful Hoque\nAIDS and Behavior, 2025.\nView Publication\n\n\n\nMd Ariful Hoque, Zoran Bursac, and B. M. Golam Kibria\nStats, 8(2), 28, 2025.\nView Publication\n\n\n\nMd Ariful Hoque and B. M. Golam Kibria\nResearch in Statistics, 2(1), 2364747, 2024.\n\n\n\nMd Ariful Hoque and B. M. Golam Kibria\nSurveys in Mathematics and its Applications, 18, 183–221, 2023."
   },
   {
-    "objectID": "publications.html#conference-abstracts",
-    "href": "publications.html#conference-abstracts",
+    "objectID": "publications.html#conference-presentations",
+    "href": "publications.html#conference-presentations",
     "title": "Publications",
-    "section": "Conference abstracts",
-    "text": "Conference abstracts\n\nBreaking Barriers to Fertility Preservation (FP): A Comprehensive Study of Diverse Cancer Patients\nStaci J. Marbin, Keya Ganatra, Bibiana Escobar, Sunwoo Han, Md Ariful Hoque, and Pasquale Patrizio\nFertility and Sterility, 2026. Abstract O-143, ASRM Scientific Congress.\nView Abstract"
-  },
-  {
-    "objectID": "publications.html#in-revision",
-    "href": "publications.html#in-revision",
-    "title": "Publications",
-    "section": "In revision",
-    "text": "In revision\n\nAddressing Multicollinearity Using Two-Parameter Estimators for the Linear Regression Model: Theory, Simulation and Application\nMd Ariful Hoque, Zoran Bursac, and B. M. Golam Kibria"
+    "section": "Conference presentations",
+    "text": "Conference presentations\n\nMarbin, S. J., Ganatra, K., Escobar, B., Han, S., Hoque, M. A., & Patrizio, P. (October 2026). Breaking Barriers to Fertility Preservation (FP): A Comprehensive Study of Diverse Cancer Patients. American Society for Reproductive Medicine. Abstract\nHoque, M. A., Kibria, B. M. G., & Bursac, Z. (March 2026). New Two-Parameter Ridge Estimators for Improving the Linear Regression Model under Multicollinearity: Theory, Simulation, and Application. Annual ASA Florida Chapter Meeting.\nHoque, M. A., Bursac, Z., & Kibria, B. M. G. (March 2026). New Two-Parameter Ridge Estimators for Improving the Linear Regression Model under Multicollinearity: Theory, Simulation, and Application. Stempel College Research Day.\nHoque, M. A., Bursac, Z., & Kibria, B. M. G. (August 2025). Testing the Coefficients for the Two-Parameter Multicollinear Linear Regression Model. Joint Statistical Meetings, speed presentation.\nHoque, M. A., Bursac, Z., & Kibria, B. M. G. (August 2025). On Some Test Statistics for Testing the Regression Coefficients for the Two Parameter Multicollinear Regression Models: Simulation and Applications. Stempel College Research Day.\nHoque, M. A., & Kibria, B. M. G. (2023). Some One and Two Parameter Estimators for the Multicollinear Logistic Regression Model: Theory, Simulation, and Applications. Eighth International Webinar on Recent Trends in Statistical Theory and Applications.\nHoque, M. A., & Kibria, B. M. G. (2023). Some One and Two Parameter Estimators for the Multicollinear Logistic Regression Model: Theory, Simulation, and Applications. Annual Mini-Conference in Statistical Methods and Mentoring."
   },
   {
     "objectID": "projects.html",
@@ -81,7 +74,7 @@
     "href": "projects.html#smaller-projects",
     "title": "Projects",
     "section": "Smaller projects",
-    "text": "Smaller projects\n\nClassifying breast cancer diagnoses with machine learning\nRegression analysis in SAS/IML\nUtility disruption, damage and household wellbeing after Hurricane Harvey\nPredicting forest fires in the Bejaia and Sidi-Bel Abbes regions of Algeria"
+    "text": "Smaller projects\n\nClassifying breast cancer diagnoses with machine learning\nRegression analysis in SAS/IML\nNonparametric regression analysis of Portland cement data\nUtility disruption, damage and household wellbeing after Hurricane Harvey\nPredicting forest fires in the Bejaia and Sidi-Bel Abbes regions of Algeria"
   },
   {
     "objectID": "research.html",
@@ -112,18 +105,39 @@
     "text": "Collaborative health research\nI work with teams on maternal and neonatal health, oncology and fertility preservation, HIV/AIDS, COVID-19, and environmental and climate health. In the environmental studies we have used logistic regression, weighted quantile sum (WQS) regression, Bayesian kernel machine regression (BKMR), structural equation models, multiple imputation and sensitivity analyses."
   },
   {
+    "objectID": "research.html#ai-and-explainable-prediction",
+    "href": "research.html#ai-and-explainable-prediction",
+    "title": "Research",
+    "section": "AI and explainable prediction",
+    "text": "AI and explainable prediction\nI am exploring how large language models can support simulation, regression analysis, survival analysis and the interpretation of public health data, with attention to stability, evaluation and transparency. I also compare logistic, beta and high-dimensional regression methods for prediction, using explainable AI to interpret the models."
+  },
+  {
+    "objectID": "research.html#meningioma",
+    "href": "research.html#meningioma",
+    "title": "Research",
+    "section": "Meningioma",
+    "text": "Meningioma\nI collaborate on meningioma research: preprocessing DNA methylation data, principal component analysis and molecular clustering."
+  },
+  {
+    "objectID": "research.html#research-interests",
+    "href": "research.html#research-interests",
+    "title": "Research",
+    "section": "Research interests",
+    "text": "Research interests\nBiostatistics and public health data analytics; regression modeling and statistical inference; multicollinearity and shrinkage estimation; high-dimensional modeling; survival and longitudinal analysis; clinical trial design and analysis; randomized controlled trial methodology; causal inference and mediation analysis; LLM, RAG and agentic AI; epidemiology and population health; environmental and climate health statistics; multiple testing; missing data and multiple imputation; Monte Carlo simulation; machine learning and AI for health data; neural networks and deep learning; robust methods; computational and reproducible research."
+  },
+  {
     "objectID": "experience.html",
     "href": "experience.html",
     "title": "Experience",
     "section": "",
-    "text": "Florida International University\nAugust 2023 – Present\n\nDevelop one- and two-parameter regression estimators and test them by Monte Carlo simulation.\nAnalyze environmental and public health data in R and SAS.\nHelp write manuscripts and statistical reports.\n\n\n\n\nFlorida International University\nAugust 2023 – Present\n\nFunded under an NIH RCMI grant.\nRun analyses for studies on maternal health, oncology, HIV/AIDS, COVID-19, climate health, and Alzheimer’s disease.\nUse regression, survival analysis, epidemiologic methods and machine learning on clinical and population data.\nPrepare tables, figures and reports, with code that can be rerun.\n\n\n\n\nFlorida International University\nAugust 2021 – July 2023\nConducted methodological research comparing one- and two-parameter estimators for multicollinear Gaussian linear regression models using simulation studies and applications.\n\n\n\nUniversity of Dhaka\n2017 – 2018\nConducted research on the socioeconomic impact of dengue outbreaks in Dhaka using survey-based statistical analysis, including data collection, cleaning, visualization, and analysis."
+    "text": "Florida International University\nAugust 2023 – Present\n\nDevelop one- and two-parameter regression estimators and test them by Monte Carlo simulation.\nCompare Type I error and statistical power across regression methods.\nWork on ridge, Liu, Elastic Net and robust estimation.\nAnalyze environmental and public health data in R and SAS.\nHelp write manuscripts and statistical reports.\n\n\n\n\nFlorida International University\nAugust 2023 – Present\n\nFunded under an NIH RCMI grant.\nRun analyses for studies on maternal health, oncology, HIV/AIDS, COVID-19, climate health, and Alzheimer’s disease.\nUse regression, survival analysis, epidemiologic methods and machine learning on clinical and population data.\nStudy environmental metal mixtures and maternal and newborn outcomes, including gestational hypertension, gestational diabetes and neonatal respiratory distress syndrome.\nAnalyze barriers to fertility preservation among cancer patients at an NCI-designated cancer center.\nModel Alzheimer’s disease progression with ADNI data (Kaplan-Meier, Cox and multi-state models, LASSO, DeepSurv).\nEstimated excess mortality among people with HIV in Florida early in the COVID-19 pandemic, and compared SARS-CoV-2 infection rates among sexual minority men with and without HIV (CRUSH study).\nWork on the Climate Change and Community Health Consequences in Colombia (5C) project.\nVolunteer on a Baptist Health systematic review of biostatistical methods in orthopedic cancer and joinpoint analysis.\nExplore AI and LLM-assisted analysis workflows and explainable AI; collaborate on meningioma DNA methylation work.\nManage data (harmonization, missing data, multiple imputation, sensitivity analyses) and prepare tables, figures and reports in R and Quarto.\n\n\n\n\nFlorida International University\nAugust 2021 – July 2023\nConducted methodological research comparing one- and two-parameter estimators for multicollinear Gaussian linear regression models using simulation studies and applications.\n\n\n\nUniversity of Dhaka\n2017 – 2018\nConducted research on the socioeconomic impact of dengue outbreaks in Dhaka using survey-based statistical analysis, including data collection, cleaning, visualization, and analysis."
   },
   {
     "objectID": "experience.html#academic-research-experience",
     "href": "experience.html#academic-research-experience",
     "title": "Experience",
     "section": "",
-    "text": "Florida International University\nAugust 2023 – Present\n\nDevelop one- and two-parameter regression estimators and test them by Monte Carlo simulation.\nAnalyze environmental and public health data in R and SAS.\nHelp write manuscripts and statistical reports.\n\n\n\n\nFlorida International University\nAugust 2023 – Present\n\nFunded under an NIH RCMI grant.\nRun analyses for studies on maternal health, oncology, HIV/AIDS, COVID-19, climate health, and Alzheimer’s disease.\nUse regression, survival analysis, epidemiologic methods and machine learning on clinical and population data.\nPrepare tables, figures and reports, with code that can be rerun.\n\n\n\n\nFlorida International University\nAugust 2021 – July 2023\nConducted methodological research comparing one- and two-parameter estimators for multicollinear Gaussian linear regression models using simulation studies and applications.\n\n\n\nUniversity of Dhaka\n2017 – 2018\nConducted research on the socioeconomic impact of dengue outbreaks in Dhaka using survey-based statistical analysis, including data collection, cleaning, visualization, and analysis."
+    "text": "Florida International University\nAugust 2023 – Present\n\nDevelop one- and two-parameter regression estimators and test them by Monte Carlo simulation.\nCompare Type I error and statistical power across regression methods.\nWork on ridge, Liu, Elastic Net and robust estimation.\nAnalyze environmental and public health data in R and SAS.\nHelp write manuscripts and statistical reports.\n\n\n\n\nFlorida International University\nAugust 2023 – Present\n\nFunded under an NIH RCMI grant.\nRun analyses for studies on maternal health, oncology, HIV/AIDS, COVID-19, climate health, and Alzheimer’s disease.\nUse regression, survival analysis, epidemiologic methods and machine learning on clinical and population data.\nStudy environmental metal mixtures and maternal and newborn outcomes, including gestational hypertension, gestational diabetes and neonatal respiratory distress syndrome.\nAnalyze barriers to fertility preservation among cancer patients at an NCI-designated cancer center.\nModel Alzheimer’s disease progression with ADNI data (Kaplan-Meier, Cox and multi-state models, LASSO, DeepSurv).\nEstimated excess mortality among people with HIV in Florida early in the COVID-19 pandemic, and compared SARS-CoV-2 infection rates among sexual minority men with and without HIV (CRUSH study).\nWork on the Climate Change and Community Health Consequences in Colombia (5C) project.\nVolunteer on a Baptist Health systematic review of biostatistical methods in orthopedic cancer and joinpoint analysis.\nExplore AI and LLM-assisted analysis workflows and explainable AI; collaborate on meningioma DNA methylation work.\nManage data (harmonization, missing data, multiple imputation, sensitivity analyses) and prepare tables, figures and reports in R and Quarto.\n\n\n\n\nFlorida International University\nAugust 2021 – July 2023\nConducted methodological research comparing one- and two-parameter estimators for multicollinear Gaussian linear regression models using simulation studies and applications.\n\n\n\nUniversity of Dhaka\n2017 – 2018\nConducted research on the socioeconomic impact of dengue outbreaks in Dhaka using survey-based statistical analysis, including data collection, cleaning, visualization, and analysis."
   },
   {
     "objectID": "experience.html#education",
@@ -133,18 +147,32 @@
     "text": "Education\n\nPhD Candidate (ABD) — Biostatistics & Data Analytics\nFlorida International University\n2023 – Expected Summer 2027\n\n\nMS in Statistics\nFlorida International University\n2023\n\n\nMS in Statistics\nUniversity of Dhaka\n2020\n\n\nBachelor of Science (Honors) in Statistics\nUniversity of Dhaka\n2018"
   },
   {
+    "objectID": "experience.html#thesis-and-dissertation",
+    "href": "experience.html#thesis-and-dissertation",
+    "title": "Experience",
+    "section": "Thesis and dissertation",
+    "text": "Thesis and dissertation\nDissertation, Biostatistics, FIU (2023 – present). Test statistics for testing the regression coefficients for the one- and two-parameter multicollinear regression models: an empirical comparison. Advisors: Dr. Zoran Bursac and Dr. B. M. Golam Kibria.\nMS thesis, Statistics, FIU (2021 – 2023). On some two-parameter biased estimators for the logistic regression model: simulations and applications. Advisor: Dr. B. M. Golam Kibria.\nMS thesis, Statistics, University of Dhaka (2019 – 2020). Determining the optimal changepoint models and their applications on time series data. Advisor: Dr. Anamul Haque Sajib."
+  },
+  {
+    "objectID": "experience.html#honors-and-grants",
+    "href": "experience.html#honors-and-grants",
+    "title": "Experience",
+    "section": "Honors and grants",
+    "text": "Honors and grants\n\nGraduate Assistantship, Florida International University, 2023\nGraduate Teaching Assistantship, Florida International University, 2021\nBangladesh Sweden Trust Fund Scholarship, Ministry of Finance, Bangladesh, 2021\nGovernment Honors Scholarship (merit), University of Dhaka, 2018"
+  },
+  {
     "objectID": "teaching.html",
     "href": "teaching.html",
     "title": "Teaching",
     "section": "",
-    "text": "Florida International University\n\nMay 2024 – August 2024\n\nTaught generalized linear models, including Poisson regression.\nIntroduced ridge, LASSO and Elastic Net.\n\n\n\n\n\nFlorida International University\n\nAugust 2023 – Present\n\nI help with course materials, run discussion and support sessions, grade assignments and mentor students in graduate biostatistics and public health courses.\n\n\n\n\n\nFlorida International University\n\nAugust 2021 – July 2023\n\nSupported undergraduate and graduate statistics courses."
+    "text": "Florida International University\n\nMay 2024 – August 2024\n\nTaught generalized linear models, including Poisson regression.\nIntroduced ridge, LASSO and Elastic Net.\nUsed applied modeling examples to connect theory, computation and interpretation.\n\n\n\n\n\nFlorida International University\n\nAugust 2023 – Present\n\nR for Health Data Science: helped Dr. Boubakari Ibrahimou prepare and deliver course material.\nBiostatistics I, with Dr. Changwon Yoo: ran discussion sections, office hours and support sessions.\nApplied Statistical Methods for Discrete Data, with Dr. Ibrahimou: grading and student mentoring.\n\n\n\n\n\nFlorida International University\n\nAugust 2021 – July 2023\n\nRan discussion sections, proctored exams and supported students in undergraduate and graduate statistics courses."
   },
   {
     "objectID": "teaching.html#teaching-experience",
     "href": "teaching.html#teaching-experience",
     "title": "Teaching",
     "section": "",
-    "text": "Florida International University\n\nMay 2024 – August 2024\n\nTaught generalized linear models, including Poisson regression.\nIntroduced ridge, LASSO and Elastic Net.\n\n\n\n\n\nFlorida International University\n\nAugust 2023 – Present\n\nI help with course materials, run discussion and support sessions, grade assignments and mentor students in graduate biostatistics and public health courses.\n\n\n\n\n\nFlorida International University\n\nAugust 2021 – July 2023\n\nSupported undergraduate and graduate statistics courses."
+    "text": "Florida International University\n\nMay 2024 – August 2024\n\nTaught generalized linear models, including Poisson regression.\nIntroduced ridge, LASSO and Elastic Net.\nUsed applied modeling examples to connect theory, computation and interpretation.\n\n\n\n\n\nFlorida International University\n\nAugust 2023 – Present\n\nR for Health Data Science: helped Dr. Boubakari Ibrahimou prepare and deliver course material.\nBiostatistics I, with Dr. Changwon Yoo: ran discussion sections, office hours and support sessions.\nApplied Statistical Methods for Discrete Data, with Dr. Ibrahimou: grading and student mentoring.\n\n\n\n\n\nFlorida International University\n\nAugust 2021 – July 2023\n\nRan discussion sections, proctored exams and supported students in undergraduate and graduate statistics courses."
   },
   {
     "objectID": "teaching.html#student-evaluations",
@@ -168,11 +196,18 @@
     "text": "I’m a PhD candidate (ABD) in biostatistics and data analytics at Florida International University in Miami, and I expect to finish in summer 2027. Before this I studied statistics at the University of Dhaka and at FIU."
   },
   {
-    "objectID": "about.html#tools-and-methods",
-    "href": "about.html#tools-and-methods",
+    "objectID": "about.html#skills",
+    "href": "about.html#skills",
     "title": "About",
-    "section": "Tools and methods",
-    "text": "Tools and methods\nI mostly work in R and SAS, and also use SQL and Python. I write with Quarto, R Markdown and LaTeX, and use Git and GitHub. I have used Excel, SPSS, Stata and REDCap.\nMethods I use include linear and logistic regression, survival and longitudinal analysis, causal inference, multiple imputation, Monte Carlo simulation, shrinkage estimation, and machine learning, including neural networks."
+    "section": "Skills",
+    "text": "Skills\nProgramming: R (tidyverse, ggplot2, survival, glmnet, broom, surveillance), SAS (LOGISTIC, GENMOD, PHREG, MIXED, ODS), SQL and Python (pandas, NumPy, SciPy, statsmodels, scikit-learn)\nMethods: regression modeling, survival and longitudinal analysis, clinical trial design, missing data and multiple imputation, causal inference and mediation, indirect treatment comparisons (MAIC, STC), shrinkage estimation, epidemiologic methods\nMachine learning and AI: PyTorch, TensorFlow, Hugging Face Transformers, LangChain, deep learning including DeepSurv, explainable AI\nVisualization: ggplot2, Seaborn, Matplotlib, Tableau, Power BI\nOther tools: Quarto, R Markdown, LaTeX, Git, GitHub, REDCap, HPC/Slurm, Excel, SPSS, Stata\nLanguages: Bangla (native), English (professional proficiency)\nI also have hands-on training in clinical trial statistical programming, including CDISC SDTM and ADaM concepts, SAP implementation and independent validation."
+  },
+  {
+    "objectID": "about.html#courses-and-certificates",
+    "href": "about.html#courses-and-certificates",
+    "title": "About",
+    "section": "Courses and certificates",
+    "text": "Courses and certificates\nAll from LinkedIn Learning, 2026:\n\nSQL, Power BI and Tableau Essential Training\nData Analysis with Python and Pandas\nMachine Learning with scikit-learn\nIntroduction to Large Language Models and Prompt Engineering (Pearson)"
   },
   {
     "objectID": "about.html#membership",

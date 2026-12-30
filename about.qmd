@@ -7,11 +7,30 @@ toc: true
 
 I'm a PhD candidate (ABD) in biostatistics and data analytics at Florida International University in Miami, and I expect to finish in summer 2027. Before this I studied statistics at the University of Dhaka and at FIU.
 
-## Tools and methods
+## Skills
 
-I mostly work in R and SAS, and also use SQL and Python. I write with Quarto, R Markdown and LaTeX, and use Git and GitHub. I have used Excel, SPSS, Stata and REDCap.
+**Programming:** R (tidyverse, ggplot2, survival, glmnet, broom, surveillance), SAS (LOGISTIC, GENMOD, PHREG, MIXED, ODS), SQL and Python (pandas, NumPy, SciPy, statsmodels, scikit-learn)
 
-Methods I use include linear and logistic regression, survival and longitudinal analysis, causal inference, multiple imputation, Monte Carlo simulation, shrinkage estimation, and machine learning, including neural networks.
+**Methods:** regression modeling, survival and longitudinal analysis, clinical trial design, missing data and multiple imputation, causal inference and mediation, indirect treatment comparisons (MAIC, STC), shrinkage estimation, epidemiologic methods
+
+**Machine learning and AI:** PyTorch, TensorFlow, Hugging Face Transformers, LangChain, deep learning including DeepSurv, explainable AI
+
+**Visualization:** ggplot2, Seaborn, Matplotlib, Tableau, Power BI
+
+**Other tools:** Quarto, R Markdown, LaTeX, Git, GitHub, REDCap, HPC/Slurm, Excel, SPSS, Stata
+
+**Languages:** Bangla (native), English (professional proficiency)
+
+I also have hands-on training in clinical trial statistical programming, including CDISC SDTM and ADaM concepts, SAP implementation and independent validation.
+
+## Courses and certificates
+
+All from LinkedIn Learning, 2026:
+
+- SQL, Power BI and Tableau Essential Training
+- Data Analysis with Python and Pandas
+- Machine Learning with scikit-learn
+- Introduction to Large Language Models and Prompt Engineering (Pearson)
 
 ## Membership
 

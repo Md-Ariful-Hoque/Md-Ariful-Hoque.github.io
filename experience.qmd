@@ -13,6 +13,8 @@ toc: true
 *August 2023 – Present*
 
 - Develop one- and two-parameter regression estimators and test them by Monte Carlo simulation.
+- Compare Type I error and statistical power across regression methods.
+- Work on ridge, Liu, Elastic Net and robust estimation.
 - Analyze environmental and public health data in R and SAS.
 - Help write manuscripts and statistical reports.
 
@@ -27,7 +29,14 @@ toc: true
 - Funded under an NIH RCMI grant.
 - Run analyses for studies on maternal health, oncology, HIV/AIDS, COVID-19, climate health, and Alzheimer's disease.
 - Use regression, survival analysis, epidemiologic methods and machine learning on clinical and population data.
-- Prepare tables, figures and reports, with code that can be rerun.
+- Study environmental metal mixtures and maternal and newborn outcomes, including gestational hypertension, gestational diabetes and neonatal respiratory distress syndrome.
+- Analyze barriers to fertility preservation among cancer patients at an NCI-designated cancer center.
+- Model Alzheimer's disease progression with ADNI data (Kaplan-Meier, Cox and multi-state models, LASSO, DeepSurv).
+- Estimated excess mortality among people with HIV in Florida early in the COVID-19 pandemic, and compared SARS-CoV-2 infection rates among sexual minority men with and without HIV (CRUSH study).
+- Work on the Climate Change and Community Health Consequences in Colombia (5C) project.
+- Volunteer on a Baptist Health systematic review of biostatistical methods in orthopedic cancer and joinpoint analysis.
+- Explore AI and LLM-assisted analysis workflows and explainable AI; collaborate on meningioma DNA methylation work.
+- Manage data (harmonization, missing data, multiple imputation, sensitivity analyses) and prepare tables, figures and reports in R and Quarto.
 
 :::
 
@@ -84,3 +93,18 @@ Conducted research on the socioeconomic impact of dengue outbreaks in Dhaka usin
 2018
 
 :::
+
+## Thesis and dissertation
+
+**Dissertation, Biostatistics, FIU (2023 – present).** Test statistics for testing the regression coefficients for the one- and two-parameter multicollinear regression models: an empirical comparison. Advisors: Dr. Zoran Bursac and Dr. B. M. Golam Kibria.
+
+**MS thesis, Statistics, FIU (2021 – 2023).** On some two-parameter biased estimators for the logistic regression model: simulations and applications. Advisor: Dr. B. M. Golam Kibria.
+
+**MS thesis, Statistics, University of Dhaka (2019 – 2020).** Determining the optimal changepoint models and their applications on time series data. Advisor: Dr. Anamul Haque Sajib.
+
+## Honors and grants
+
+- Graduate Assistantship, Florida International University, 2023
+- Graduate Teaching Assistantship, Florida International University, 2021
+- Bangladesh Sweden Trust Fund Scholarship, Ministry of Finance, Bangladesh, 2021
+- Government Honors Scholarship (merit), University of Dhaka, 2018

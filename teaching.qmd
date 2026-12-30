@@ -15,6 +15,7 @@ toc: true
 
 - Taught generalized linear models, including Poisson regression.
 - Introduced ridge, LASSO and Elastic Net.
+- Used applied modeling examples to connect theory, computation and interpretation.
 
 :::
 
@@ -26,7 +27,9 @@ toc: true
 
 *August 2023 – Present*
 
-- I help with course materials, run discussion and support sessions, grade assignments and mentor students in graduate biostatistics and public health courses.
+- R for Health Data Science: helped Dr. Boubakari Ibrahimou prepare and deliver course material.
+- Biostatistics I, with Dr. Changwon Yoo: ran discussion sections, office hours and support sessions.
+- Applied Statistical Methods for Discrete Data, with Dr. Ibrahimou: grading and student mentoring.
 
 :::
 
@@ -38,7 +41,7 @@ toc: true
 
 *August 2021 – July 2023*
 
-- Supported undergraduate and graduate statistics courses.
+- Ran discussion sections, proctored exams and supported students in undergraduate and graduate statistics courses.
 
 :::
 

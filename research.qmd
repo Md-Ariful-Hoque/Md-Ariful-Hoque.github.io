@@ -14,3 +14,15 @@ Using longitudinal data, I model who progresses from cognitively normal to mild 
 ## Collaborative health research
 
 I work with teams on maternal and neonatal health, oncology and fertility preservation, HIV/AIDS, COVID-19, and environmental and climate health. In the environmental studies we have used logistic regression, weighted quantile sum (WQS) regression, Bayesian kernel machine regression (BKMR), structural equation models, multiple imputation and sensitivity analyses.
+
+## AI and explainable prediction
+
+I am exploring how large language models can support simulation, regression analysis, survival analysis and the interpretation of public health data, with attention to stability, evaluation and transparency. I also compare logistic, beta and high-dimensional regression methods for prediction, using explainable AI to interpret the models.
+
+## Meningioma
+
+I collaborate on meningioma research: preprocessing DNA methylation data, principal component analysis and molecular clustering.
+
+## Research interests
+
+Biostatistics and public health data analytics; regression modeling and statistical inference; multicollinearity and shrinkage estimation; high-dimensional modeling; survival and longitudinal analysis; clinical trial design and analysis; randomized controlled trial methodology; causal inference and mediation analysis; LLM, RAG and agentic AI; epidemiology and population health; environmental and climate health statistics; multiple testing; missing data and multiple imputation; Monte Carlo simulation; machine learning and AI for health data; neural networks and deep learning; robust methods; computational and reproducible research.

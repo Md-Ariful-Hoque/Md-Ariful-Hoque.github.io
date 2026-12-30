@@ -72,26 +72,12 @@ S. Dhungel, M. K. Ward, G. A. Barreto, et al., including **Md Ariful Hoque**
 :::
 
 
-## Conference abstracts
+## Conference presentations
 
-::: {.publication-card}
-
-### Breaking Barriers to Fertility Preservation (FP): A Comprehensive Study of Diverse Cancer Patients
-
-Staci J. Marbin, Keya Ganatra, Bibiana Escobar, Sunwoo Han, **Md Ariful Hoque**, and Pasquale Patrizio  
-*Fertility and Sterility*, 2026. Abstract O-143, ASRM Scientific Congress.
-
-[View Abstract](https://doi.org/10.1016/j.fertnstert.2026.08.251){.btn .btn-sm .btn-outline-primary}
-
-:::
-
-
-## In revision
-
-::: {.publication-card}
-
-### Addressing Multicollinearity Using Two-Parameter Estimators for the Linear Regression Model: Theory, Simulation and Application
-
-**Md Ariful Hoque**, Zoran Bursac, and B. M. Golam Kibria
-
-:::
+- Marbin, S. J., Ganatra, K., Escobar, B., Han, S., **Hoque, M. A.**, & Patrizio, P. (October 2026). Breaking Barriers to Fertility Preservation (FP): A Comprehensive Study of Diverse Cancer Patients. *American Society for Reproductive Medicine*. [Abstract](https://doi.org/10.1016/j.fertnstert.2026.08.251)
+- **Hoque, M. A.**, Kibria, B. M. G., & Bursac, Z. (March 2026). New Two-Parameter Ridge Estimators for Improving the Linear Regression Model under Multicollinearity: Theory, Simulation, and Application. *Annual ASA Florida Chapter Meeting*.
+- **Hoque, M. A.**, Bursac, Z., & Kibria, B. M. G. (March 2026). New Two-Parameter Ridge Estimators for Improving the Linear Regression Model under Multicollinearity: Theory, Simulation, and Application. *Stempel College Research Day*.
+- **Hoque, M. A.**, Bursac, Z., & Kibria, B. M. G. (August 2025). Testing the Coefficients for the Two-Parameter Multicollinear Linear Regression Model. *Joint Statistical Meetings*, speed presentation.
+- **Hoque, M. A.**, Bursac, Z., & Kibria, B. M. G. (August 2025). On Some Test Statistics for Testing the Regression Coefficients for the Two Parameter Multicollinear Regression Models: Simulation and Applications. *Stempel College Research Day*.
+- **Hoque, M. A.**, & Kibria, B. M. G. (2023). Some One and Two Parameter Estimators for the Multicollinear Logistic Regression Model: Theory, Simulation, and Applications. *Eighth International Webinar on Recent Trends in Statistical Theory and Applications*.
+- **Hoque, M. A.**, & Kibria, B. M. G. (2023). Some One and Two Parameter Estimators for the Multicollinear Logistic Regression Model: Theory, Simulation, and Applications. *Annual Mini-Conference in Statistical Methods and Mentoring*.

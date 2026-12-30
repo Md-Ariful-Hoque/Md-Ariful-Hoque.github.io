@@ -21,7 +21,7 @@ I'm a PhD candidate in biostatistics at Florida International University. Much o
 </p>
 
 <p class="hero-description">
-I also work as a research assistant on health studies, including maternal health, HIV, COVID-19 and Alzheimer's disease.
+I also work as a research assistant on health studies, including maternal health, oncology, HIV, COVID-19 and Alzheimer's disease. Lately I have also been looking at how explainable AI and large language models can be used carefully in statistical work.
 </p>
 
 [Download CV](Md_Ariful_Hoque_CV.pdf){.btn .btn-primary}

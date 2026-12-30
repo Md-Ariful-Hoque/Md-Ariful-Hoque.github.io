@@ -23,5 +23,6 @@ I contributed to this population-based cohort study of climate and health in Sou
 
 - Classifying breast cancer diagnoses with machine learning
 - Regression analysis in SAS/IML
+- Nonparametric regression analysis of Portland cement data
 - Utility disruption, damage and household wellbeing after Hurricane Harvey
 - Predicting forest fires in the Bejaia and Sidi-Bel Abbes regions of Algeria
